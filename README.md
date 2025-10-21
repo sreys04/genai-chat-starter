@@ -24,9 +24,9 @@ python main.py
 # or
 uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
-- Frontend: http://localhost:8000
-- API Docs: http://localhost:8000/docs
-- Health: http://localhost:8000/api/health
+- Frontend: [http://localhost:8000](http://localhost:8000)
+- API Docs: [http://localhost:8000/docs](http://localhost:8000/docs)
+- Health: [http://localhost:8000/api/health](http://localhost:8000/api/health)
 
 ## RAG (optional)
 ```bash
